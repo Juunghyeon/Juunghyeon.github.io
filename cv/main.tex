@@ -21,7 +21,7 @@
   {\fontsize{12.5}{14.5}\selectfont\bfseries}
   {}{0pt}{\MakeUppercase}
   [\vspace{1pt}{\color{ruleblue}\titlerule[0.55pt]}]
-\titlespacing*{\section}{0pt}{13pt}{6pt}
+\titlespacing*{\section}{0pt}{9pt}{5pt}
 
 \newcommand{\datedline}[2]{%
   \par\noindent
@@ -52,8 +52,14 @@
 
 \newcommand{\pubentry}[1]{\item #1}
 \newcommand{\contactseparator}{\enspace\textbar\enspace}
+\newcommand{\applicationpdf}[3]{%
+  \ifdefined\ApplicationCV
+    #1\href{https://juunghyeon.github.io/assets/files/#2}{#3}%
+  \fi
+}
 
 \begin{document}
+\enlargethispage{12pt}
 
 {\centering
   {\fontsize{33}{37}\selectfont\bfseries Jeonghyeon Kim\par}
@@ -67,6 +73,10 @@
     \contactseparator
     \href{https://Juunghyeon.github.io}{Juunghyeon.github.io}\par
   }
+  \vspace{5pt}
+  {\small Robotics researcher focused on \textbf{control-oriented dynamics modeling},
+    \textbf{model-based control}, and \textbf{contact-rich interaction}.\par
+    Experience includes MPC, reinforcement learning, perception, and real-time ROS~2.\par}
 }
 \vspace{7pt}
 {\color{ruleblue}\hrule height 0.45pt}
@@ -80,7 +90,7 @@
 \note{Funding: Master's Research Encouragement Grant, National Research Foundation of Korea (2025)}
 
 \entry{Korea University}{B.S. in Mechanical Engineering}{Seoul, Republic of Korea}{Mar. 2019 -- Feb. 2025}
-\detail{GPA: 3.91/4.5}
+\detail{GPA: 3.90/4.5}
 
 \section{Research Experience}
 
@@ -114,8 +124,8 @@
 \smallskip
 \textit{Preprints}\par
 \compactlist
-\pubentry{\textbf{Jeonghyeon Kim} and Shinsuk Park, ``Feasible Is Not Faithful: Task Preservation in Feasibility Restoration,'' preprint, 2026.}
-\pubentry{\textbf{Jeonghyeon Kim}, Jaesang Kim, and Shinsuk Park, ``Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids,'' preprint, 2026.}
+\pubentry{\textbf{J.-H. Kim} and S. Park, ``Feasible Is Not Faithful: Task Preservation in Feasibility Restoration,'' preprint, 2026.\applicationpdf{~}{feasible-is-not-faithful-preprint.pdf}{[PDF]}}
+\pubentry{\textbf{J.-H. Kim}, J. Kim, and S. Park, ``Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids,'' preprint, 2026.\applicationpdf{~}{hold-before-you-step-preprint.pdf}{[PDF]}}
 
 \end{itemize}
 
