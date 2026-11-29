@@ -52,9 +52,10 @@
 
 \newcommand{\pubentry}[1]{\item #1}
 \newcommand{\contactseparator}{\enspace\textbar\enspace}
-\newcommand{\applicationpdf}[3]{%
+\newcommand{\applicationpreprintlinks}[2]{%
   \ifdefined\ApplicationCV
-    #1\href{https://juunghyeon.github.io/assets/files/#2}{#3}%
+    ~\href{https://juunghyeon.github.io/assets/files/#1}{[PDF]}%
+    \enspace\href{https://juunghyeon.github.io/#2/}{[Project]}%
   \fi
 }
 
@@ -118,17 +119,20 @@
 
 \textit{Accepted}\par
 \compactlist
-\pubentry{Hyeon-Yeong Ju, \textbf{Jeong-Hyeon Kim}, and Shin-Suk Park, ``A Study on Improving Sim-to-Real Accuracy through Dynamics Parameter Tuning in Reinforcement Learning-based Mapless Navigation,'' \textit{Journal of Institute of Control, Robotics and Systems}, accepted, 2026.}
+\pubentry{Hyeon-Yeong Ju, \textbf{Jeong-Hyeon Kim}, and Shin-Suk Park, ``Improvement of Sim-to-real Accuracy Through Dynamics Parameter Tuning in Reinforcement Learning-based Mapless Navigation,'' \textit{Journal of Institute of Control, Robotics and Systems}, accepted, 2026.}
 
 \end{itemize}
 \smallskip
 \textit{Preprints}\par
 \compactlist
-\pubentry{\textbf{J.-H. Kim} and S. Park, ``Feasible Is Not Faithful: Task Preservation in Feasibility Restoration,'' preprint, 2026.\applicationpdf{~}{feasible-is-not-faithful-preprint.pdf}{[PDF]}}
-\pubentry{\textbf{J.-H. Kim}, J. Kim, and S. Park, ``Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids,'' preprint, 2026.\applicationpdf{~}{hold-before-you-step-preprint.pdf}{[PDF]}}
+\pubentry{\textbf{Jeonghyeon Kim} and Shinsuk Park, ``Feasible Is Not Faithful: Task Preservation in Feasibility Restoration,'' preprint, 2026.\applicationpreprintlinks{feasible-is-not-faithful-preprint.pdf}{feasible-is-not-faithful}}
+\pubentry{\textbf{Jeonghyeon Kim}, Jaesang Kim, and Shinsuk Park, ``Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids,'' preprint, 2026.\applicationpreprintlinks{hold-before-you-step-preprint.pdf}{hold-before-you-step}}
 
 \end{itemize}
 
+\newpage
+\vspace*{5pt}
+\fontsize{10.5}{13}\selectfont
 \section{Conference Presentations}
 \compactlist
 
@@ -136,9 +140,6 @@
 
 \end{itemize}
 
-\newpage
-\vspace*{5pt}
-\fontsize{10.5}{13}\selectfont
 \titlespacing*{\section}{0pt}{26pt}{9pt}
 \section{Selected Undergraduate Design Projects}
 
@@ -151,13 +152,14 @@
 \project{Ladder-Crossing Robot}{Mar. 2023 -- Sep. 2023}
 \compactlist
   \item Led a five-person team designing and prototyping a rung-by-rung ladder-crossing robot, including its gripping mechanism and Arduino-based motion control.
-\end{itemize}\medskip
+\end{itemize}
+\note{Design Award, Capstone Design Fair, Korea University (Dec. 2023)}
 
 \project{Solar-Tracking Parasol}{Sep. 2023 -- Nov. 2023}
 \compactlist
   \item Designed a linkage mechanism and light-tracking controller for an automatically orienting parasol.
 \end{itemize}
-\note{Bronze Award, Creative Comprehensive Design Competition; Design Award, Capstone Design Fair (2023)}
+\note{Bronze Award, Creative Comprehensive Design Competition, Korea University (Oct. 2023)}
 
 \section{Teaching Experience}
 \renewcommand{\arraystretch}{1.24}
@@ -183,6 +185,6 @@
 \renewcommand{\arraystretch}{1}
 \section{Military Service}
 
-\project{Mandatory Military Service, Republic of Korea}{Jan. 2020 -- Oct. 2022}
+\project{Mandatory Military Service, Republic of Korea}{Jan. 2020 -- Oct. 2021}
 
 \end{document}
