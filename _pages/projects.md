@@ -140,6 +140,7 @@ author_profile: true
       {% if project.award %}<p class="pub-row__award"><i class="fas fa-award" aria-hidden="true"></i> {{ project.award }}</p>{% endif %}
       {% assign sum = project.home_result | default: project.summary %}{% if sum %}<p class="pub-row__summary">{{ sum }}</p>{% endif %}
       {% if project.role and project.authors == nil %}<p class="pub-row__role">Role: {{ project.role }}{% if project.team %}, {{ project.team }}{% endif %}</p>{% endif %}
+      {% if project.arxiv %}<p class="pub-row__paper"><a href="https://arxiv.org/abs/{{ project.arxiv }}">arXiv:{{ project.arxiv }}</a></p>{% endif %}
       {% if project.paper_pdf %}<p class="pub-row__paper"><a href="{{ project.paper_pdf | relative_url }}" aria-label="Preprint PDF for {{ project.title | escape }}">Preprint PDF</a></p>{% endif %}
     </div>
   </div>

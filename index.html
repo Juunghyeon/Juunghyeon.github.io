@@ -75,7 +75,7 @@ classes: home-academic
     {% if p.authors %}<p class="ha-pub__authors">{{ p.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
     <p class="ha-pub__venue"><em>{% if p.venue %}{{ p.venue }}, {{ p.status | downcase }}{% else %}{{ p.status }}{% endif %}</em>, {{ p.date | date: "%Y" }}</p>
     <p class="ha-pub__sum">{{ p.home_result | default: p.summary }}</p>
-    <p class="ha-pub__links">{% if p.project_site %}<a href="{{ p.project_site }}">Project page</a>{% else %}<a href="{{ p.url | relative_url }}">Project page</a>{% endif %}{% if p.paper_pdf %}<a href="{{ p.paper_pdf | relative_url }}">PDF</a>{% endif %}</p>
+    <p class="ha-pub__links">{% if p.project_site %}<a href="{{ p.project_site }}">Project page</a>{% else %}<a href="{{ p.url | relative_url }}">Project page</a>{% endif %}{% if p.paper_pdf %}<a href="{{ p.paper_pdf | relative_url }}">PDF</a>{% endif %}{% if p.arxiv %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>{% endif %}</p>
   </div>
 </div>
 {% endfor %}
